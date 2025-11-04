@@ -1,0 +1,1 @@
+SELECT item_id ,return_date FROM operations
